@@ -1,0 +1,155 @@
+{
+  "schema_version": 2,
+  "active_work_id": "admin-cms-implementation-d3a6ec07",
+  "works": {
+    "admin-cms-implementation-d3a6ec07": {
+      "work_id": "admin-cms-implementation-d3a6ec07",
+      "active_plan": "C:\\Users\\dikky\\OneDrive\\Documents\\Nps\\my-app\\.omo\\plans\\admin-cms-implementation.md",
+      "plan_name": "admin-cms-implementation",
+      "status": "completed",
+      "started_at": "2026-05-31T15:06:19.555Z",
+      "updated_at": "2026-06-01T06:16:37.919Z",
+      "session_ids": [
+        "opencode:ses_18181747affep64EA4b24EypSQ",
+        "opencode:ses_1816d217fffeTNSzeo1g33XU3y",
+        "opencode:ses_1816cfea8ffe5QGEhr3G3Vrgdt",
+        "opencode:ses_1816ccfefffeD3ySBiAdve7lMs",
+        "opencode:ses_1816ba0c5ffeyQFzAmC6Axmtyg",
+        "opencode:ses_1816a3ab9ffeJg3Sf3pSLDvLcO",
+        "opencode:ses_1816a2f1bffeezpEB3VR47LkvX",
+        "opencode:ses_1812a767bffewOgE6t11OPjb7R",
+        "opencode:ses_181288792ffe2Dtq6AcATgceSy",
+        "opencode:ses_18125003fffe6h7lgG11j9QlkW",
+        "opencode:ses_181242681ffeqCwAfLOfGsv6cv"
+      ],
+      "session_origins": {
+        "opencode:ses_18181747affep64EA4b24EypSQ": "direct",
+        "opencode:ses_1816d217fffeTNSzeo1g33XU3y": "appended",
+        "opencode:ses_1816cfea8ffe5QGEhr3G3Vrgdt": "appended",
+        "opencode:ses_1816ccfefffeD3ySBiAdve7lMs": "appended",
+        "opencode:ses_1816ba0c5ffeyQFzAmC6Axmtyg": "appended",
+        "opencode:ses_1816a3ab9ffeJg3Sf3pSLDvLcO": "appended",
+        "opencode:ses_1816a2f1bffeezpEB3VR47LkvX": "appended",
+        "opencode:ses_1812a767bffewOgE6t11OPjb7R": "appended",
+        "opencode:ses_181288792ffe2Dtq6AcATgceSy": "appended",
+        "opencode:ses_18125003fffe6h7lgG11j9QlkW": "appended",
+        "opencode:ses_181242681ffeqCwAfLOfGsv6cv": "appended"
+      },
+      "agent": "atlas",
+      "task_sessions": {
+        "todo:31": {
+          "task_key": "todo:31",
+          "task_label": "31",
+          "task_title": "Admin mutations → revalidatePath('/') integration (verify all admin actions call it)",
+          "session_id": "opencode:ses_181288792ffe2Dtq6AcATgceSy",
+          "agent": "Sisyphus-Junior",
+          "category": "quick",
+          "started_at": "2026-05-31T16:21:34.539Z",
+          "status": "completed",
+          "updated_at": "2026-05-31T16:23:13.502Z",
+          "ended_at": "2026-05-31T16:23:13.496Z",
+          "elapsed_ms": 98957
+        },
+        "todo:33": {
+          "task_key": "todo:33",
+          "task_label": "33",
+          "task_title": "Test Execution (vitest + Playwright smoke test)",
+          "session_id": "opencode:ses_181288792ffe2Dtq6AcATgceSy",
+          "agent": "Sisyphus-Junior",
+          "category": "quick",
+          "started_at": "2026-05-31T16:23:30.638Z",
+          "status": "completed",
+          "updated_at": "2026-05-31T16:24:52.179Z",
+          "ended_at": "2026-05-31T16:24:52.179Z",
+          "elapsed_ms": 81541
+        },
+        "todo:34": {
+          "task_key": "todo:34",
+          "task_label": "34",
+          "task_title": "Responsive Verification (9 breakpoints)",
+          "session_id": "opencode:ses_181242681ffeqCwAfLOfGsv6cv",
+          "agent": "Sisyphus-Junior",
+          "category": "unspecified-high",
+          "started_at": "2026-05-31T16:27:20.067Z",
+          "status": "running",
+          "updated_at": "2026-05-31T16:27:20.461Z"
+        }
+      },
+      "ended_at": "2026-06-01T06:16:37.919Z",
+      "elapsed_ms": 54618364
+    }
+  },
+  "active_plan": "C:\\Users\\dikky\\OneDrive\\Documents\\Nps\\my-app\\.omo\\plans\\admin-cms-implementation.md",
+  "started_at": "2026-05-31T15:06:19.555Z",
+  "status": "completed",
+  "updated_at": "2026-06-01T06:16:37.919Z",
+  "session_ids": [
+    "opencode:ses_18181747affep64EA4b24EypSQ",
+    "opencode:ses_1816d217fffeTNSzeo1g33XU3y",
+    "opencode:ses_1816cfea8ffe5QGEhr3G3Vrgdt",
+    "opencode:ses_1816ccfefffeD3ySBiAdve7lMs",
+    "opencode:ses_1816ba0c5ffeyQFzAmC6Axmtyg",
+    "opencode:ses_1816a3ab9ffeJg3Sf3pSLDvLcO",
+    "opencode:ses_1816a2f1bffeezpEB3VR47LkvX",
+    "opencode:ses_1812a767bffewOgE6t11OPjb7R",
+    "opencode:ses_181288792ffe2Dtq6AcATgceSy",
+    "opencode:ses_18125003fffe6h7lgG11j9QlkW",
+    "opencode:ses_181242681ffeqCwAfLOfGsv6cv"
+  ],
+  "session_origins": {
+    "opencode:ses_18181747affep64EA4b24EypSQ": "direct",
+    "opencode:ses_1816d217fffeTNSzeo1g33XU3y": "appended",
+    "opencode:ses_1816cfea8ffe5QGEhr3G3Vrgdt": "appended",
+    "opencode:ses_1816ccfefffeD3ySBiAdve7lMs": "appended",
+    "opencode:ses_1816ba0c5ffeyQFzAmC6Axmtyg": "appended",
+    "opencode:ses_1816a3ab9ffeJg3Sf3pSLDvLcO": "appended",
+    "opencode:ses_1816a2f1bffeezpEB3VR47LkvX": "appended",
+    "opencode:ses_1812a767bffewOgE6t11OPjb7R": "appended",
+    "opencode:ses_181288792ffe2Dtq6AcATgceSy": "appended",
+    "opencode:ses_18125003fffe6h7lgG11j9QlkW": "appended",
+    "opencode:ses_181242681ffeqCwAfLOfGsv6cv": "appended"
+  },
+  "plan_name": "admin-cms-implementation",
+  "task_sessions": {
+    "todo:31": {
+      "task_key": "todo:31",
+      "task_label": "31",
+      "task_title": "Admin mutations → revalidatePath('/') integration (verify all admin actions call it)",
+      "session_id": "opencode:ses_181288792ffe2Dtq6AcATgceSy",
+      "agent": "Sisyphus-Junior",
+      "category": "quick",
+      "started_at": "2026-05-31T16:21:34.539Z",
+      "status": "completed",
+      "updated_at": "2026-05-31T16:23:13.502Z",
+      "ended_at": "2026-05-31T16:23:13.496Z",
+      "elapsed_ms": 98957
+    },
+    "todo:33": {
+      "task_key": "todo:33",
+      "task_label": "33",
+      "task_title": "Test Execution (vitest + Playwright smoke test)",
+      "session_id": "opencode:ses_181288792ffe2Dtq6AcATgceSy",
+      "agent": "Sisyphus-Junior",
+      "category": "quick",
+      "started_at": "2026-05-31T16:23:30.638Z",
+      "status": "completed",
+      "updated_at": "2026-05-31T16:24:52.179Z",
+      "ended_at": "2026-05-31T16:24:52.179Z",
+      "elapsed_ms": 81541
+    },
+    "todo:34": {
+      "task_key": "todo:34",
+      "task_label": "34",
+      "task_title": "Responsive Verification (9 breakpoints)",
+      "session_id": "opencode:ses_181242681ffeqCwAfLOfGsv6cv",
+      "agent": "Sisyphus-Junior",
+      "category": "unspecified-high",
+      "started_at": "2026-05-31T16:27:20.067Z",
+      "status": "running",
+      "updated_at": "2026-05-31T16:27:20.461Z"
+    }
+  },
+  "agent": "atlas",
+  "ended_at": "2026-06-01T06:16:37.919Z",
+  "elapsed_ms": 54618364
+}
